@@ -20,3 +20,5 @@
 ## Fase 2 creazione spatola
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2017.34.07.png?raw=true)
 ### Per la creazione di questa parte, ho preso l'immagine di partenza, l'ho clonata, e l'ho ruotata fino a far combaciare la parte piana della spatola con quella del piano dell'area di lavoro. Dopo di che ho creato un piano e l'ho opportunamente curvato per fargli seguire le curve delle piegature del metallo. 
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.01.48.png?raw=true)
+Ho preso poi il mio piano, l'ho collocato sopra alla figura della spatola e ne ho tagliato metà, per poter lavorare meglio sulla forma. Sopra a questo piano ho poi lavorato con lo strumento cut per ottenere i fori come quelli presenti sulla superficie, dopo aver tracciato il disegno di questi ho cancellato la parte, ed una volta fatto questo, mi sono concentrato sulle forme della parte superiore. 
