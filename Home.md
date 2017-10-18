@@ -28,3 +28,6 @@
 ### Con lo strumento muovi ho selezionato i vertici di entrambe le parti e li ho spostati fino ad ottenere le piegature laterali del ferro presenti nel mio oggetto e, utilizzando il comando shell, ho dato un piccolo spessore al mio piano, uguale a quello del ferro in figura. Questo comando ha creato una situazione complicata nel mio modello, dove ho avuto un eccesso di vertici e edges, che ho eliminato, modificando e rivedendo la topologia del mio modello con i comandi cut, move e Swift loop, in quanto in fase di turbosmooth, gli n-gons costituivano un serio problema in quanto creavano delle ombreggiature nere indesiderate. 
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-16%20alle%2019.16.08.png?raw=true)
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-16%20alle%2019.38.21.png?raw=true)
+### Ora, utilizzando il turbosmooth, la spatola assume la forma corretta.
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2022.48.57.png?raw=true)
+### L'ultima fase della modellazione consiste nell'unire i due pezzi da me creati, ovvero il manico e la parte in metallo della spatola, attraverso il comando (s) snap ed ottenere così la figura da me desiderata.
