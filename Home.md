@@ -13,3 +13,5 @@
 ### Successivamente ho diviso a metà il manico in versione grezza, ho messo su uno stesso piano i vertici muovendoli uno a uno e dopo con simmetry ho specchiato questa parte. La parte sotto però, nella spatola reale, non risulta perfettamente simmetrica nella parte finale, muovendo i vertici e tenendo come riferimento l'immagine sotto della spatola, ho ricreato la forma.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-14%20alle%2019.46.28.png?raw=true)
 ### Dopo di che ho selezionato gli edges nella parte superiore del manico e usando il comando scala ho creato la parte superiore del manico. Mentre selezionando i vertici di entrambi i lati della figura e muovendoli ho arrotondato il manico. 
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-14%20alle%2022.57.56.png?raw=true)
+### Per creare gli intagli che vanno a determinare l'impugnatura ho utilizzato il comando cut con degli Swift loop molto vicini tra di loro, e poi ho mosso selezionando i vertici interessati, la parte interessata verso il basso, mantenendo le proporzioni dell'oggetto reale. 
