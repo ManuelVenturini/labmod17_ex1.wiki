@@ -30,6 +30,6 @@
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-16%20alle%2019.38.21.png?raw=true)
 ### Ora, utilizzando il turbosmooth, la spatola assume la forma corretta.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2022.48.57.png?raw=true)
-### L'ultima fase della modellazione consiste nell'unire i due pezzi da me creati, ovvero il manico e la parte in metallo della spatola, attraverso il comando (s) snap ed ottenere così la figura da me desiderata.
+### L'ultima fase della modellazione consiste nell'unire i due pezzi da me creati, ovvero il manico e la parte in metallo della spatola, attraverso il comando (s) snap ed ottenere così la figura da me desiderata. Prima di aver unire i pezzi, li sovrappongo alla figura di partenza, per verificare che questi coincidano.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2023.00.39.png?raw=true)
-### Dopo aver unito i pezzi, li sovrappongo alla figura di partenza, per verificare che questi coincidano.
+### Una volta uniti i pezzi con il comando snap, la spatola è completa e la modellazione può dirsi conclusa.
