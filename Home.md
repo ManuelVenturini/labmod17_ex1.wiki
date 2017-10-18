@@ -1,0 +1,3 @@
+# Modellazione Spatola
+## Fase 1 creazione manico
+### Nella prima fase della modellazione, dopo aver inserito 2 immagini della mia spatola nella zona di lavoro, ho creato un cilindro, ho cancellato la parte superiore e quella laterale facendolo diventare un cerchio, ho estruso il bordo e ho eliminato la parte centrale, creando una sorta di buco. Ho iniziato quindi a modellare il manico partendo dal foro situato all'estremità della mia spatola. 
