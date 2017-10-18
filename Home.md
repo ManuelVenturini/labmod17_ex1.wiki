@@ -21,5 +21,7 @@
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2017.34.07.png?raw=true)
 ### Per la creazione di questa parte, ho preso l'immagine di partenza, l'ho clonata, e l'ho ruotata fino a far combaciare la parte piana della spatola con quella del piano dell'area di lavoro. Dopo di che ho creato un piano e l'ho opportunamente curvato per fargli seguire le curve delle piegature del metallo. 
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.01.48.png?raw=true)
-Ho preso poi il mio piano, l'ho collocato sotto alla figura della spatola e ne ho tagliato metà, per poter lavorare meglio sulla forma. Sopra a questo piano ho poi lavorato con lo strumento muovi e ho ricalcato la forma originaria della parte in ferro della spatola.
+### Ho preso poi il mio piano, l'ho collocato sotto alla figura della spatola e ne ho tagliato metà, per poter lavorare meglio sulla forma. Sopra a questo piano ho poi lavorato con lo strumento muovi e ho ricalcato la forma originaria della parte in ferro della spatola.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.21.59.png?raw=true)
+### Dopo aver fatto questo, con lo strumento cut ho ricalcato i fori presenti sulla superficie del mio oggetto, con lo strumento simmetry l'ho specchiato e selezionando i border, ho usato bridge per ottenere un piano unico.
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.58.38.png?raw=true)
