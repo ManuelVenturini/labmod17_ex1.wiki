@@ -1,4 +1,4 @@
-# Modellazione Spatola
+## # Modellazione Spatola
 ## Fase 1 creazione manico
 ### Nella prima fase della modellazione, dopo aver inserito 2 immagini della mia spatola nella zona di lavoro, ho creato un cilindro, ho cancellato la parte superiore e quella laterale facendolo diventare un cerchio, ho estruso il bordo e ho eliminato la parte centrale, creando una sorta di buco. Ho iniziato quindi a modellare il manico partendo dal foro situato all'estremità della mia spatola. 
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-12%20alle%2017.47.09.png)
@@ -19,3 +19,6 @@
 ### Lo stesso procedimento è stato adottato anche nei confronti dell'intaglio presente nella parte superiore
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2016.25.00.png?raw=true)
 ### Nella parte superiore del manico invece, utilizzando degli Swift loop molto vicini tra di loro, ho fatto in modo che a turbosmooth attivato, le curve generate abbiano la conformazione ideale per questa superficie.
+## Fase 2 creazione spatola
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2017.34.07.png?raw=true)
+### Per la creazione di questa parte, ho preso l'immagine di partenza, l'ho clonata, e l'ho ruotata fino a far combaciare la parte piana della spatola con quella del piano dell'area di lavoro. Dopo di che ho creato un piano e l'ho opportunamente curvato per fargli seguire le curve delle piegature del metallo. 
