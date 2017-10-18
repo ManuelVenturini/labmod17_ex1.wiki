@@ -17,3 +17,5 @@
 ### Per creare gli intagli che vanno a determinare l'impugnatura ho utilizzato il comando cut con degli Swift loop molto vicini tra di loro, e poi ho mosso selezionando i vertici interessati, la parte interessata verso il basso, mantenendo le proporzioni dell'oggetto reale. 
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2015.59.58.png?raw=true)
 ### Lo stesso procedimento è stato adottato anche nei confronti dell'intaglio presente nella parte superiore
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2016.25.00.png?raw=true)
+### Nella parte superiore del manico invece, utilizzando degli Swift loop molto vicini tra di loro, ho fatto in modo che a turbosmooth attivato, le curve generate abbiano la conformazione ideale per questa superficie.
