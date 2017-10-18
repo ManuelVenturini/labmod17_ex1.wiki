@@ -4,6 +4,8 @@
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-12%20alle%2017.47.09.png)
 ### Dopo aver creato il buco, ho convertito l'elemento in un editable poly, ho modificato i suoi vertici con move fino ad ottenere una forma simile a quella del fondo del manico e ho estruso la forma.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-13%20alle%2015.14.12.png?raw=true)
-### Successivamente ho mosso i vertex della forma da me estrusa fino ad ottenere una forma simile a quella della parte che sto modellando e ho creato un piano per poi ottenere la parte restante del manico.
+### Successivamente ho mosso i vertex della forma da me estrusa fino ad ottenere una forma simile a quella della parte che sto modellando.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-14%20alle%2016.34.14.png?raw=true)
 ### Mi sono focalizzato poi sul foro presente all'estremità, in particolare sulle sue curve, lavorando con gli strumenti cut, Swift loop e move ho creato dei cerchi concentrici molto vicini tra loro e successivamente con il comando move ho spostato i vertici della parte interessata verso il basso. Ho effettuato questa manovra in quanto dopo diversi tentativi fallimentari, è risultata la migliore al fine di ottenere la topologia da me desiderata. 
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-14%20alle%2016.48.09.png?raw=true)
+### Dopo aver terminato questa parte, ho creato un'ellisse, ne ho tagliato le estremità, ho mosso i vertex fino ad ottenere una forma uguale a quella del manico, l'ho posizionata davanti alla parte finale del manico e utilizzando il comando bridge dopo aver selezionato gli edges di entrambe le figure, ho ottenuto un pezzo unico. Questo pezzo unico può considerarsi una prima versione molto grezza del manico.
