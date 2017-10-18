@@ -33,3 +33,4 @@
 ### L'ultima fase della modellazione consiste nell'unire i due pezzi da me creati, ovvero il manico e la parte in metallo della spatola, attraverso il comando (s) snap ed ottenere così la figura da me desiderata. Prima di aver unire i pezzi, li sovrappongo alla figura di partenza, per verificare che questi coincidano.
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2023.00.39.png?raw=true)
 ### Una volta uniti i pezzi con il comando snap, la spatola è completa e la modellazione può dirsi conclusa.
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2023.36.15.png?raw=true)
