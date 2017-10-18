@@ -1,2 +1,0 @@
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-12%20alle%2017.47.09.png)
-### Dopo aver creato il buco, ho convertito l'elemento in un editable poly, ho modificato i suoi vertici con move fino ad ottenere una forma simile a quella del fondo del manico e ho estruso la forma.
