@@ -17,20 +17,20 @@
 ### Lo stesso procedimento è stato adottato anche nei confronti dell'intaglio presente nella parte superiore
 ![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-15%20alle%2015.59.58.png?raw=true)
 ### Nella parte superiore del manico invece, utilizzando degli Swift loop molto vicini tra di loro, ho fatto in modo che a turbosmooth attivato, le curve generate abbiano la conformazione ideale per questa superficie.
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-15%20alle%2015.50.27.png?raw=true)
 ## Fase 2 creazione spatola
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2017.34.07.png?raw=true)
 ### Per la creazione di questa parte, ho preso l'immagine di partenza, l'ho clonata, e l'ho ruotata fino a far combaciare la parte piana della spatola con quella del piano dell'area di lavoro. Dopo di che ho creato un piano e l'ho opportunamente curvato per fargli seguire le curve delle piegature del metallo. 
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.01.48.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-15%20alle%2017.34.07.png?raw=true)
 ### Ho preso poi il mio piano, l'ho collocato sotto alla figura della spatola e ne ho tagliato metà, per poter lavorare meglio sulla forma. Sopra a questo piano ho poi lavorato con lo strumento muovi e ho ricalcato la forma originaria della parte in ferro della spatola.
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.21.59.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-15%20alle%2018.21.59.png?raw=true)
 ### Dopo aver fatto questo, con lo strumento cut ho ricalcato i fori presenti sulla superficie del mio oggetto, con lo strumento simmetry l'ho specchiato e selezionando i border, ho usato bridge per ottenere un piano unico.
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-15%20alle%2018.58.38.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-15%20alle%2018.58.38.png?raw=true)
 ### Con lo strumento muovi ho selezionato i vertici di entrambe le parti e li ho spostati fino ad ottenere le piegature laterali del ferro presenti nel mio oggetto e, utilizzando il comando shell, ho dato un piccolo spessore al mio piano, uguale a quello del ferro in figura. Questo comando ha creato una situazione complicata nel mio modello, dove ho avuto un eccesso di vertici e edges, che ho eliminato, modificando e rivedendo la topologia del mio modello con i comandi cut, move e Swift loop, in quanto in fase di turbosmooth, gli n-gons costituivano un serio problema in quanto creavano delle ombreggiature nere indesiderate. 
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-16%20alle%2019.16.08.png?raw=true)
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-16%20alle%2019.38.21.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-16%20alle%2018.32.23.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-16%20alle%2019.16.08.png?raw=true)
 ### Ora, utilizzando il turbosmooth, la spatola assume la forma corretta.
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2022.48.57.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-16%20alle%2018.50.10.png?raw=true)
 ### L'ultima fase della modellazione consiste nell'unire i due pezzi da me creati, ovvero il manico e la parte in metallo della spatola, attraverso il comando (s) snap ed ottenere così la figura da me desiderata. Prima di aver unire i pezzi, li sovrappongo alla figura di partenza, per verificare che questi coincidano.
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2023.00.39.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-17%20alle%2023.00.39.png?raw=true)
 ### Una volta uniti i pezzi con il comando snap, la spatola è completa e la modellazione può dirsi conclusa.
-![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/ref/Schermata%202017-10-17%20alle%2023.36.15.png?raw=true)
+![](https://github.com/ManuelVenturini/labmod17_ex1/blob/master/img/tutorial/Schermata%202017-10-17%20alle%2023.36.15.png?raw=true)
